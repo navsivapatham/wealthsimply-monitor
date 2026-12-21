@@ -1,5 +1,9 @@
 # WealthSimply Monitor
 
+> **Retired (December 2026).** This project is no longer running or maintained. The monitor and its
+> Telegram bot were shut down, and the bot has been deleted. The code stays here as a reference;
+> nothing below is supported.
+
 A Python-based trading intelligence bot that monitors stock positions via SnapTrade, calculates technical indicators, and sends buy signals over Telegram. Designed for self-hosted use on a local server.
 
 **No trade execution** — notify and log only.
